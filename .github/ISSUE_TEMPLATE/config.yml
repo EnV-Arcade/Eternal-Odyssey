@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Community Support
+    url: https://discord.gg/xrrQZDAWv5
+    about: Join our Discord server for general questions and community discussion
+  - name: 📖 Documentation
+    url: https://github.com/EnV-Arcade/Eternal-Odyssey/wiki
+    about: Check the wiki for guides, FAQs, and modpack information
